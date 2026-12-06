@@ -1,0 +1,35 @@
+﻿arquivo,fonte,linhas,colunas
+tabelas/T01_corpus.csv,NB20/C1/composicao_janelas,3,8
+tabelas/T02_delimitacao_temporal.csv,NB21/complemento documental Google Trends,5,6
+tabelas/T03_referencias_humanas.csv,NB18/tabelas/concordancia_metricas.csv; subconjunto global,5,16
+tabelas/T04_diversidade_lexical.csv,NB16/tabelas/E1/df_rarefacao_d3.csv,30,7
+tabelas/T05_distribuicao_tematica.csv,NB17/tabelas/df_distribuicoes_finais_e4.csv,135,9
+tabelas/T06_modelos_lexicais.csv,NB19/encerramento_notebook19/sintese_modelos_finais.csv,5,29
+tabelas/T07_modelos_semanticos.csv,NB19B/encerramento_notebook19b/tabelas/comparacao_principal.csv,5,16
+tabelas/T08_posicionamentos.csv,NB20/C1/distribuicoes_janelas; T1-A,27,19
+tabelas/T09_regularidades.csv,NB20/C2/regularidades,4,8
+tabelas/T10_alvos_enquadramentos.csv,NB20/C1/distribuicoes_janelas; T2-A e T4-A,114,19
+tabelas/T11_classificacao_seletiva.csv,NB20/C3/referencia_oof; usar reconciliação original NB19B para valores OOF,2,10
+tabelas/T12_sinteses.csv,NB21/C.1-C.2,10,7
+complementos/A01_descobertas.csv,NB21/C.1-C.2,40,6
+complementos/A02_respostas.csv,NB21/C.1-C.2,5,4
+complementos/A03_contribuicoes.csv,NB21/C.1-C.2,5,4
+complementos/A04_limitacoes.csv,NB21/C.1-C.2,10,4
+complementos/A05_rastreabilidade.csv,NB21/C.1-C.2; manifesto NB15 reconciliado,82,4
+complementos/A06_reconciliacao_OOF.csv,NB21/B.3; NB19B e NB20,6,6
+complementos/A07_suportes_humanos.csv,NB18/tabelas/suporte_configuracoes.csv,50,9
+complementos/A08_repeticoes.csv,NB16/tabelas/E1/df_resumo_repeticoes_d1.csv,3,10
+complementos/A09_atributos_robustos.csv,NB16/tabelas/E2/df_atributos_robustos_e4.csv,105,4
+complementos/A10_estabilidade_tematica.csv,NB17/tabelas/df_estabilidade_sementes_e4.csv,6,12
+complementos/A11_suportes_cenarios.csv,NB20/C2/suportes_janelas,15,7
+complementos/A12_posicionamento_condicionado.csv,NB20/C1/posicionamentos_condicionados,18,8
+complementos/A13_multirrotulo.csv,NB20/C3/diagnosticos_multirrotulo,4,15
+complementos/A14_concordancia_multirrotulo.csv,NB20/C3/concordancia_multirrotulo,2,17
+complementos/A15_retencao_seletiva.csv,NB20/C3/retencao_global,3,7
+complementos/A16_regularidades_seletivas.csv,NB20/C3/regularidades,4,11
+complementos/A17_concordancia_modelos.csv,NB20/B12/concordancia_modelos,3,5
+complementos/A18_sensibilidade_ponderacao.csv,NB20/C1/sensibilidade_ponderacao,21,9
+complementos/A19_decisoes_nb20.csv,NB20/checkpoint definitivo,26,4
+complementos/A20_limitacoes_nb20.csv,NB20/checkpoint definitivo,25,5
+complementos/A21_distribuicao_tematica_compacta.csv,NB17/tabelas/df_distribuicoes_finais_e4.csv; LDA,90,6
+complementos/A22_proximidade_lexical.csv,NB16/tabelas/E3/df_pares_sintese_f3.csv,5,4

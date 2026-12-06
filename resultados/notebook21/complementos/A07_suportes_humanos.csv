@@ -1,0 +1,51 @@
+﻿configuracao,rotulo,unidades,comentarios,grupos_textuais,videos,janelas,reconciliados,individuais
+T1-A,Favorável,174,174,174,17,3,23,151
+T1-A,Contrário,78,78,78,18,3,10,68
+T1-A,Sem posicionamento identificável,282,282,278,18,3,37,245
+T1-B,Favorável,174,174,174,17,3,23,151
+T1-B,Contrário,78,78,78,18,3,10,68
+T1-B,Sem posicionamento identificável,282,282,278,18,3,37,245
+T1-B,Condicional,17,17,17,12,3,0,17
+T1-B,Ambivalente,5,5,5,4,2,0,5
+T2-A,Alvo não identificável,43,43,39,16,3,7,36
+T2-A,Atores e grupos políticos,134,134,134,16,3,16,118
+T2-A,Comunicação e participantes do debate,79,79,79,14,3,15,64
+T2-A,Condições e consequências socioeconômicas,82,82,82,16,3,15,67
+T2-A,Empresários e empregadores,24,24,24,10,3,3,21
+T2-A,Escala ou jornada vigente,55,55,55,13,3,6,49
+T2-A,"Governo, instituições e políticas públicas",50,50,50,15,3,3,47
+T2-A,Informação ou argumento,52,52,52,14,3,6,46
+T2-A,Legislação e direitos trabalhistas,11,11,11,8,3,2,9
+T2-A,Mudança ou proposta de jornada,129,129,129,17,3,12,117
+T2-A,Trabalhadores e grupos sociais,34,34,34,15,3,1,33
+T3-A,Positivo,147,143,143,17,3,14,133
+T3-A,Negativo,441,351,351,18,3,59,382
+T3-A,Neutro,39,39,39,17,3,1,38
+T4-A,Direitos e exploração do trabalho,91,91,91,17,3,12,79
+T4-A,Econômico,142,142,142,17,3,19,123
+T4-A,Emprego e organização do trabalho,138,138,138,18,3,20,118
+T4-A,Formulação e viabilidade da proposta,124,124,124,17,3,19,105
+T4-A,Não identificável,57,57,53,16,3,8,49
+T4-A,Político e ideológico,169,169,169,18,3,19,150
+T4-A,Qualidade da informação e do debate,102,102,102,17,3,18,84
+T4-A,"Saúde, bem-estar e tempo disponível",67,67,67,15,3,6,61
+T4-B,Direitos e exploração do trabalho,91,91,91,17,3,12,79
+T4-B,Econômico,142,142,142,17,3,19,123
+T4-B,Emprego e organização do trabalho,138,138,138,18,3,20,118
+T4-B,Formulação e viabilidade da proposta,124,124,124,17,3,19,105
+T4-B,Não identificável,57,57,53,16,3,8,49
+T4-B,Político e ideológico,169,169,169,18,3,19,150
+T4-B,Qualidade da informação e do debate,102,102,102,17,3,18,84
+T4-B,Religioso,5,5,5,3,2,0,5
+T4-B,"Saúde, bem-estar e tempo disponível",67,67,67,15,3,6,61
+T5-A,Atores e grupos políticos :: Negativo,108,108,108,16,3,15,93
+T5-A,Atores e grupos políticos :: Positivo,26,26,26,9,3,1,25
+T5-A,Comunicação e participantes do debate :: Negativo,60,60,60,13,3,10,50
+T5-A,Condições e consequências socioeconômicas :: Negativo,64,64,64,15,3,12,52
+T5-A,Empresários e empregadores :: Negativo,20,20,20,9,3,2,18
+T5-A,Escala ou jornada vigente :: Negativo,50,50,50,12,3,6,44
+T5-A,"Governo, instituições e políticas públicas :: Negativo",43,43,43,15,3,2,41
+T5-A,Informação ou argumento :: Negativo,27,27,27,10,3,5,22
+T5-A,Mudança ou proposta de jornada :: Negativo,51,51,51,17,3,6,45
+T5-A,Mudança ou proposta de jornada :: Positivo,68,68,68,17,3,6,62
+T5-A,Trabalhadores e grupos sociais :: Negativo,21,21,21,13,3,1,20

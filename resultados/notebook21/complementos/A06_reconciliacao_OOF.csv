@@ -1,0 +1,7 @@
+﻿indicador,fonte_original_nb19b,referencia_nb20,diferenca_absoluta,tolerancia,reconciliado
+comentarios,534.0,534.0,0.0,0.0,True
+aceitos,283.0,283.0,0.0,0.0,True
+abstencoes,251.0,251.0,0.0,0.0,True
+cobertura,0.5299625468164794,0.5299625468164794,0.0,1e-06,True
+acuracia_aceitos,0.8197879858657244,0.8198,1.2014134275539767e-05,5e-05,True
+f1_macro_aceitos,0.7832536851624868,0.783254,3.1483751317118447e-07,1e-06,True

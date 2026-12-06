@@ -1,0 +1,11 @@
+﻿id,dimensao,limitacao,implicacao
+L01,Corpus,"Seleção intencional, 18 vídeos e três janelas descontínuas; audiências e composição distintas.",Não generalizar para população nem inferir causalidade.
+L02,Google Trends,"Data de extração, categoria, granularidade e CSV originais não recuperados.",Documentação histórica parcial; não reproduzir índices mediante consulta nova.
+L03,Temática,"Instabilidade LDA entre sementes, orçamento de iterações e concentração NMF.",Resultados condicionados à solução selecionada.
+L04,Anotação,"72 comentários compartilhados, suportes reduzidos, referências majoritariamente individuais e ambiguidades.",Não tratar concordância como limite matemático nem referência como verdade absoluta.
+L05,Modelagem,Seleção semântica pós-hoc; sem confirmação independente ou teste prospectivo.,Ganhos condicionados às partições examinadas.
+L06,Aplicação,Erros por classe e janela; frequências agregadas podem ocultar erros individuais.,Não corrigir automaticamente frequências nem estimar precisão no corpus integral.
+L07,Multirrótulo,"Cardinalidade, limiares, conjuntos vazios e coexistência de rótulos não identificáveis com outros.",Preservar saídas originais; não aplicar T3 em cascata nem T5.
+L08,Seletiva,Escores não calibrados e retenção diferencial.,Acurácia OOF entre aceitos não se transfere ao corpus.
+L09,Sensibilidade,Cenários e técnicas compartilham corpus e referências; G2 não garante equivalência semântica.,Amplitudes não são intervalos de confiança nem replicações independentes.
+L10,Documentação,Ratificação formal da análise qualitativa e execução integral com kernel limpo não confirmadas.,Distinguir recuperação aprovada de revisão formal e Run All.

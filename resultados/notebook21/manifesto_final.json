@@ -1,0 +1,274 @@
+{
+  "versao": "N21_final_v1",
+  "execucao": "20261205T205739042943Z",
+  "status": "encerramento_computacional_com_ressalvas_documentadas",
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "checkpoint_nb20_sha256": "41901da07fd74bd612bd32bcf53778ffd8532fdeeb7f9a71e98f1eef439ccd44",
+  "fonte_documental_D02": {
+    "caminho": "dados\\processados\\integracao\\20261129T172445620572Z\\corpus_integrado_manifesto_20261129T172445620572Z.json",
+    "sha256": "57c5c1bb75f2a9bd38c56b41c924c072b3ca2f7f507c73b75029a6cc7981ae65"
+  },
+  "tabelas_principais": 12,
+  "tabelas_complementares": 22,
+  "figuras": 6,
+  "manifesto_inclui_proprio_hash": false,
+  "arquivos": [
+    {
+      "caminho": "checkpoint_final_notebook21.pkl",
+      "bytes": 44540,
+      "sha256": "25faee46fffe4a2ccd29c20b500b927fac3c2177570b5d3bfb35e50af479e7fe"
+    },
+    {
+      "caminho": "complementos/A01_descobertas.csv",
+      "bytes": 11644,
+      "sha256": "d3c6ede1d535e22a691c04da5d3dc0d2ee0c30e63372f4305240f2065d193364"
+    },
+    {
+      "caminho": "complementos/A02_respostas.csv",
+      "bytes": 2922,
+      "sha256": "802cf1a3f5ece5fedc2a29accaeed0cd1f536408c633583dc4705479e6435f58"
+    },
+    {
+      "caminho": "complementos/A03_contribuicoes.csv",
+      "bytes": 687,
+      "sha256": "32c6862782dd0a1d2b97cfdc88291ce2999a3c8b924ccd090b900630ef42270e"
+    },
+    {
+      "caminho": "complementos/A04_limitacoes.csv",
+      "bytes": 1790,
+      "sha256": "702f3042e3a3e08f1c4ffac32903637ecd9354d5f2fe757808c0300d99e65777"
+    },
+    {
+      "caminho": "complementos/A05_rastreabilidade.csv",
+      "bytes": 5125,
+      "sha256": "09be60f7cf5a0916d93e7e93e1563d3718b8501ec41192ef8a90a3cefe8449ea"
+    },
+    {
+      "caminho": "complementos/A06_reconciliacao_OOF.csv",
+      "bytes": 425,
+      "sha256": "0282d6963c7c91a51687fc440bdef79e7d878cb8ec3afda1c093f043eb999705"
+    },
+    {
+      "caminho": "complementos/A07_suportes_humanos.csv",
+      "bytes": 2960,
+      "sha256": "8b846b9adcecb2c809be8bc1769984e520a1226284ccaa4651476b217d71b997"
+    },
+    {
+      "caminho": "complementos/A08_repeticoes.csv",
+      "bytes": 547,
+      "sha256": "3d4f8fb15227821dff4ef1ed70f8309e65f680fda13a571e547d59b05e824cd9"
+    },
+    {
+      "caminho": "complementos/A09_atributos_robustos.csv",
+      "bytes": 6454,
+      "sha256": "394a0ac83c80b2c58e0f9629d4f649580b9c4436869115d88984ae8308a99934"
+    },
+    {
+      "caminho": "complementos/A10_estabilidade_tematica.csv",
+      "bytes": 1005,
+      "sha256": "6f62b0ae20421efd680a9c97e6b1cb3bc60c97c3f0ce3eb6045f125dcf4b60a7"
+    },
+    {
+      "caminho": "complementos/A11_suportes_cenarios.csv",
+      "bytes": 723,
+      "sha256": "ebafa02febb35305d84f1557da0f65204fbb019bb5eb6a8394cfec532ff376a9"
+    },
+    {
+      "caminho": "complementos/A12_posicionamento_condicionado.csv",
+      "bytes": 2164,
+      "sha256": "048097089685bca2cb0aa73d9099048451da190d4fcf04f008d6177ffa4889df"
+    },
+    {
+      "caminho": "complementos/A13_multirrotulo.csv",
+      "bytes": 922,
+      "sha256": "c872e9242ccce694d0bbf4af0c6fa289408eb3ea2de446b8651dc53c7967b0ae"
+    },
+    {
+      "caminho": "complementos/A14_concordancia_multirrotulo.csv",
+      "bytes": 586,
+      "sha256": "47486885a721878497f44e7c496aafe5f922311ded3ba3a82bfc1c36f969fcf4"
+    },
+    {
+      "caminho": "complementos/A15_retencao_seletiva.csv",
+      "bytes": 408,
+      "sha256": "dfb50f0c4aac40c3c9ce52b0c91020cbff428f93462f2c644cabe61f244d924d"
+    },
+    {
+      "caminho": "complementos/A16_regularidades_seletivas.csv",
+      "bytes": 885,
+      "sha256": "762196202aad9a6ec8fb496dfee12e858f5c7d27729bbda8dd376ddf63353c1f"
+    },
+    {
+      "caminho": "complementos/A17_concordancia_modelos.csv",
+      "bytes": 190,
+      "sha256": "8a366f0cd451531a2bb2653e9a1917df1d3da1aca77d7bf6aea386d8dcb09a9b"
+    },
+    {
+      "caminho": "complementos/A18_sensibilidade_ponderacao.csv",
+      "bytes": 2394,
+      "sha256": "81e6b881ad47b22b9f385d191c4e011d2a935d31013b0be1e83d9080737dadf5"
+    },
+    {
+      "caminho": "complementos/A19_decisoes_nb20.csv",
+      "bytes": 3106,
+      "sha256": "809202ecc748ee4a7217f195a7a105873aefe4f4f887a1949c7bcb1e7a4823ed"
+    },
+    {
+      "caminho": "complementos/A20_limitacoes_nb20.csv",
+      "bytes": 4130,
+      "sha256": "8e6d9607c61d6dd7b9bc6035096d7487c2a2faf25f2743932fee978765cbe46b"
+    },
+    {
+      "caminho": "complementos/A21_distribuicao_tematica_compacta.csv",
+      "bytes": 9155,
+      "sha256": "d4cc3d4458cd7724c9d1cae8ba9d9ca2ee8101945a0c945d3b1f343151f16177"
+    },
+    {
+      "caminho": "complementos/A22_proximidade_lexical.csv",
+      "bytes": 351,
+      "sha256": "4e76aac5649f0a22ae31194ed66b3e832c8d844ccab72ec2bbd90363403f6e5f"
+    },
+    {
+      "caminho": "documentacao/dossie_cientifico.md",
+      "bytes": 13857,
+      "sha256": "7d89cd9c43b22a07ba4e5a2a893334e850161eac384d71d2e4982dd9d2811f01"
+    },
+    {
+      "caminho": "documentacao/inventario_figuras.csv",
+      "bytes": 753,
+      "sha256": "0928c02b7306fb2ce77b6c558dd782b89064c5378ac3875787bf473499636c7b"
+    },
+    {
+      "caminho": "documentacao/inventario_tabelas.csv",
+      "bytes": 2692,
+      "sha256": "8cf71724a428a3615445138ee726b437bc0c5a30c85e961a561f6143b7b65c65"
+    },
+    {
+      "caminho": "documentacao/objetivos_avaliados.csv",
+      "bytes": 1108,
+      "sha256": "69331666d7bd5f0fbaadd0ebc055cb18813e1264376f95338e1910a9aedf0cc0"
+    },
+    {
+      "caminho": "figuras/F01_composicao.png",
+      "bytes": 66040,
+      "sha256": "beb052f94b3d167f077893917eac5adb162b2ce998513034906186887df2f938"
+    },
+    {
+      "caminho": "figuras/F01_composicao.svg",
+      "bytes": 31175,
+      "sha256": "c53bc3b309258dc0a9093b92cc1dc0b0e3dafb52a2b7ddcd049ea53e2a9aa902"
+    },
+    {
+      "caminho": "figuras/F02_rarefacao.png",
+      "bytes": 161946,
+      "sha256": "fcbb28a435d7371fcf90745251427502d0ced11bfe2e3fd5d0a3b780bc3ddb5c"
+    },
+    {
+      "caminho": "figuras/F02_rarefacao.svg",
+      "bytes": 39996,
+      "sha256": "1dfb1b85c26c3dd8e900b8a99b41f27ad4663bba141e007d587a1df72705b6d7"
+    },
+    {
+      "caminho": "figuras/F03_temas.png",
+      "bytes": 94029,
+      "sha256": "619115f29e67c07a5fd32d3d5f908db6f978284f17a5aefb284878989de16c40"
+    },
+    {
+      "caminho": "figuras/F03_temas.svg",
+      "bytes": 46938,
+      "sha256": "68865c5c2f37cb063da7c59df3b9c834fb553458c1ab4875bb62d018eac9c85a"
+    },
+    {
+      "caminho": "figuras/F04_modelos.png",
+      "bytes": 82842,
+      "sha256": "1d1c9125561cf742d732ef7cdf1eca6789f134fd772593f11ec8486bd09a30f7"
+    },
+    {
+      "caminho": "figuras/F04_modelos.svg",
+      "bytes": 40017,
+      "sha256": "94b264bd69e7586ddf5ef247386e23c2d26b14958a1aa64aa38d0c607ddfd256"
+    },
+    {
+      "caminho": "figuras/F05_posicionamentos.png",
+      "bytes": 104483,
+      "sha256": "7532a7c5b497ccb739be2648a78bbb9db1324fb72f0f6d17bf29e941acf0f988"
+    },
+    {
+      "caminho": "figuras/F05_posicionamentos.svg",
+      "bytes": 44451,
+      "sha256": "6cede2cec4d8f223a3b212299da0fcfe68be407c10f5bece6e5e7cdac172c94e"
+    },
+    {
+      "caminho": "figuras/F06_regularidades.png",
+      "bytes": 86589,
+      "sha256": "d51108a4d361c9726b2fdf45914950582ef7ca67401d010d1df1aee84e2f6922"
+    },
+    {
+      "caminho": "figuras/F06_regularidades.svg",
+      "bytes": 39935,
+      "sha256": "aa8695c8d23853656c14a78cc55cf9dd93d0fae4d57e33497da20a344acfd4b2"
+    },
+    {
+      "caminho": "tabelas/T01_corpus.csv",
+      "bytes": 276,
+      "sha256": "be5133e79624c493583db32691faae956b0db1d7d52666cbe00a8ae0dd00d8d6"
+    },
+    {
+      "caminho": "tabelas/T02_delimitacao_temporal.csv",
+      "bytes": 339,
+      "sha256": "fa0eeadeff9810421faee826f3d821bc724c5eca477502eb9a86607715992612"
+    },
+    {
+      "caminho": "tabelas/T03_referencias_humanas.csv",
+      "bytes": 1189,
+      "sha256": "04406093601c6180c129bbd8e3584b807d39f409e4ca2921efff27de96375f49"
+    },
+    {
+      "caminho": "tabelas/T04_diversidade_lexical.csv",
+      "bytes": 2241,
+      "sha256": "bd3e4debd5e9119fe90d2d48631959072dd46ccb76b1eec557c8bf29e8e5b105"
+    },
+    {
+      "caminho": "tabelas/T05_distribuicao_tematica.csv",
+      "bytes": 20229,
+      "sha256": "183ba25ce17dff7bfb5257be1b0fd35cfcfe36d3a495278608a64e6c1a6dc7d4"
+    },
+    {
+      "caminho": "tabelas/T06_modelos_lexicais.csv",
+      "bytes": 2617,
+      "sha256": "f4839d846e3b3a2b57b0f27a6b0c3bbb7a56c6de167e13bb8e8344b1ccb5d6f7"
+    },
+    {
+      "caminho": "tabelas/T07_modelos_semanticos.csv",
+      "bytes": 1607,
+      "sha256": "025819ec057e8719db6143e42a6cf267c4c60c76c67705012420b3f3ecea6b70"
+    },
+    {
+      "caminho": "tabelas/T08_posicionamentos.csv",
+      "bytes": 5799,
+      "sha256": "e91be19b3dba6d4677d583b87057df6e751fdc6ad5d62924caae5b22ff17ab39"
+    },
+    {
+      "caminho": "tabelas/T09_regularidades.csv",
+      "bytes": 495,
+      "sha256": "036c659200cf683527dad24b8081b9819f1ef27b8b3d41b6bfed14ea07e900e6"
+    },
+    {
+      "caminho": "tabelas/T10_alvos_enquadramentos.csv",
+      "bytes": 25224,
+      "sha256": "28b81be7ea63853c1dde36bbe34fc0c3ea200ed22f7826ab3f93bfb615068564"
+    },
+    {
+      "caminho": "tabelas/T11_classificacao_seletiva.csv",
+      "bytes": 277,
+      "sha256": "dd86c8cba6ae0651613a9c534c019f81f8db7cde7f13233e6cb1adb8346e0303"
+    },
+    {
+      "caminho": "tabelas/T12_sinteses.csv",
+      "bytes": 3078,
+      "sha256": "105dcf9ee805d5aa7f253ef627b02d876480408d3aceec9bb432261af905df00"
+    }
+  ],
+  "total_arquivos": 51
+}

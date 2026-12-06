@@ -1,0 +1,562 @@
+{
+  "projeto": "escala6x1-youtube",
+  "versao": "1.0.0",
+  "autor": "Alexandre Augusto Pereira Gaino",
+  "instituicao": "UTFPR",
+  "execucao_cientifica_n21": "20261205T205739042943Z",
+  "gerado_em_utc": "2026-12-06T17:36:30.212557+00:00",
+  "arquivos_inventariados": 99,
+  "notebooks": 23,
+  "modulos_python": 5,
+  "produtos_cientificos_n21": 51,
+  "auditoria_automatizada": {
+    "integridade_produtos_n21": "51/51",
+    "identificadores_padrao_Ug_remanescentes": 0,
+    "observacao": "Verificações direcionadas; não certificam anonimização integral."
+  },
+  "reprodutibilidade_integral_verificada": false,
+  "observacao": "Manifesto da nova cópia sanitizada, excluindo o próprio manifesto. Histórico privado anterior não deve ser publicado.",
+  "inventario": [
+    {
+      "arquivo": ".env.example",
+      "bytes": 654,
+      "sha256": "435e6ece429b4dc1c85ef39667e7de4c385af74f88ea2d00ef5462b78a47b379"
+    },
+    {
+      "arquivo": ".gitignore",
+      "bytes": 943,
+      "sha256": "0abe6868353d42ba9f0c8afd85bf807478002dd36fde8348ee8d7f3b01576472"
+    },
+    {
+      "arquivo": "CITATION.cff",
+      "bytes": 571,
+      "sha256": "32bd494aa1a8134f5388c9a70819ea26ac425e4e1cfcb4d69ad59643fde503c4"
+    },
+    {
+      "arquivo": "README.md",
+      "bytes": 13335,
+      "sha256": "c6493a8f3821893be8c0b43d2e3a126749c3a4a155eb1086188420323e528c27"
+    },
+    {
+      "arquivo": "ambientes/README.md",
+      "bytes": 1391,
+      "sha256": "8b0ed5246a61bd996876414ed26856c7deb4535be68812ba9b41734ccbda8ac4"
+    },
+    {
+      "arquivo": "ambientes/requirements_original.txt",
+      "bytes": 1645,
+      "sha256": "bd3bf7220b2a6b7bb26b0e0ab2401eb573c051424f3a3370afd67571ff81621f"
+    },
+    {
+      "arquivo": "ambientes/requirements_semantico.txt",
+      "bytes": 1014,
+      "sha256": "8e6a8866bb7d627806c05f419056920e9daeda2d03d8e81f9821fc8ffe9f3b01"
+    },
+    {
+      "arquivo": "dados/README.md",
+      "bytes": 1214,
+      "sha256": "9f3bb3f46b9a33ac060bbd2caed7c9e97796113cfc47df1adfa166e4682e1687"
+    },
+    {
+      "arquivo": "dados/processados/aplicacao_exploratoria/20261205T163352117595Z/embeddings/gerar_embeddings_corpus.py",
+      "bytes": 8485,
+      "sha256": "6d97a74c35ed60d8695a95dc86fcd678808b44d2bccb6d803209600b02321d02"
+    },
+    {
+      "arquivo": "dados/processados/base_supervisionada/20261203T023540932693Z/carregar_base_supervisionada.py",
+      "bytes": 2226,
+      "sha256": "9e6740699edf4294f3c5cb5f5fe41f85bfd4344d8689620c7dc53df8531c10ce"
+    },
+    {
+      "arquivo": "dados/processados/exploracao_tematica/20261201T150520736656Z/config/representacao_textual_e4.py",
+      "bytes": 4221,
+      "sha256": "bb74ae2e83750d95ed5a095a30ac659a72d40f24411553cd7d9ecbad7c74c534"
+    },
+    {
+      "arquivo": "dados/processados/modelagem_semantica_complementar/20261205T152213308468Z/embeddings/gerar_embeddings.py",
+      "bytes": 5486,
+      "sha256": "26c54422ac510cd61f091a03c5d0b0f464c15d5a0ba6f7a8000337e992784f97"
+    },
+    {
+      "arquivo": "dados/processados/preparacao_textual/20261129T173906845582Z/carregar_corpus_preparado.py",
+      "bytes": 4073,
+      "sha256": "b9228d2bad8b238a7398a4592f62296653c033c0cb65fe0ec1a17bf062df2f2f"
+    },
+    {
+      "arquivo": "documentacao/auditoria_selecao_18_videos_conclusoes_20261124T170016639059Z.md",
+      "bytes": 8939,
+      "sha256": "ca7e13e0a7e78d37e17ba62040ef54bdeef06f6995af4aae5bdaf7397c7d03d9"
+    },
+    {
+      "arquivo": "documentacao/configuracao_caminhos.md",
+      "bytes": 1124,
+      "sha256": "de163991d0e78768cf846762b76912bc0ea17c1254d0c2b33c97cc0db0aa5a3c"
+    },
+    {
+      "arquivo": "documentacao/desenho_metodologico_experimental_PLN_20261129_v1_1.md",
+      "bytes": 31990,
+      "sha256": "5d7796425dbb5c38b26a19374a29f4b818ec88b54969f0f60ed95014fc77b6f5"
+    },
+    {
+      "arquivo": "documentacao/infraestrutura/auditoria_testes_funcionais.csv",
+      "bytes": 2044,
+      "sha256": "4a7ec5e81a6cb49afc87d8c74a6d72ddf95a661a016c8c3026a3f33b5411f9d0"
+    },
+    {
+      "arquivo": "documentacao/infraestrutura/manifesto_ambiente_computacional.json",
+      "bytes": 2546,
+      "sha256": "e0e01cf9378ac0ca69fccf59355de4d5a04b071f6a69ac9b5b3ec2f1852daa14"
+    },
+    {
+      "arquivo": "documentacao/infraestrutura/registro_instalacao_dependencias.csv",
+      "bytes": 2738,
+      "sha256": "5819d955dc275b1ccd0c7f39b5eb04ced9a631a618f34a86689a13de379431d8"
+    },
+    {
+      "arquivo": "documentacao/protocolo_anotacao_v1_1.md",
+      "bytes": 2829,
+      "sha256": "0c3920c50b6bc7d1c8f36b2ccbdffd5bc24a4c4711edc47297c8a86b8f8f5cae"
+    },
+    {
+      "arquivo": "documentacao/registro_notebook_15_20261129.md",
+      "bytes": 7530,
+      "sha256": "9faeb1cde0618bcde11988217d1c49afbaaca917297344f7507744a1bd948544"
+    },
+    {
+      "arquivo": "documentacao/registro_publicacao.md",
+      "bytes": 2792,
+      "sha256": "5453cc40dfcf0f627e367ab13835abff0fbb366503a30367820ebb9d6f0a7a6e"
+    },
+    {
+      "arquivo": "documentacao/resultados_modulo_01_analise_lexical_v1_0.md",
+      "bytes": 20260,
+      "sha256": "8c50b806059be2eadb210d15e7691c599bebdd966ae0e7fe92564aa50a697d0e"
+    },
+    {
+      "arquivo": "notebooks/00_verificacao_ambiente.ipynb",
+      "bytes": 4247,
+      "sha256": "080132683643abc075528babde167324b75da9f89480876e13baee8748f90ee9"
+    },
+    {
+      "arquivo": "notebooks/01_busca_videos_piloto.ipynb",
+      "bytes": 51206,
+      "sha256": "8ff699fcbff32dcb5473182e48186d527b5d72ec0bc4809d59ce2bff71985e54"
+    },
+    {
+      "arquivo": "notebooks/02_busca_videos_parte2.ipynb",
+      "bytes": 38482,
+      "sha256": "133aa5fb78f76b8e8e6a9d8e4f64591537b8ec1a453695466a0703755e57b071"
+    },
+    {
+      "arquivo": "notebooks/03_analise_exploratoria.ipynb",
+      "bytes": 55340,
+      "sha256": "8a17444cf1b62b5281344900814cc7631b6f1ae91dab8f06acb786f669c88442"
+    },
+    {
+      "arquivo": "notebooks/04_validacao_corpus.ipynb",
+      "bytes": 42635,
+      "sha256": "79417189e1de0290a28e6bc7b48387a8984c43639acea4697d58676f402fe82a"
+    },
+    {
+      "arquivo": "notebooks/05_validacao_exportacao_vba.ipynb",
+      "bytes": 23937,
+      "sha256": "a7f6cc04ab6febfa554b5ed81fb83b7cdadf7e7448f0fd5a405d2fa7268e0ce6"
+    },
+    {
+      "arquivo": "notebooks/06_coleta_complementar_2024.ipynb",
+      "bytes": 57490,
+      "sha256": "c0b0f367a9a1f61eab7f2b2dfeb1fb1c29a12a2469fd4f27c060c8df6544740d"
+    },
+    {
+      "arquivo": "notebooks/07_inventario_corpora_2026.ipynb",
+      "bytes": 38034,
+      "sha256": "0e146573d967eff03ab10ac09161c7aae0d5dfaa93796e3a3b746f7e11287430"
+    },
+    {
+      "arquivo": "notebooks/08_coleta_comentarios_2026.ipynb",
+      "bytes": 136294,
+      "sha256": "4254949bac58309a88084f858b515516687cda3a5ddf235ddae737e396ae6e87"
+    },
+    {
+      "arquivo": "notebooks/09_analise_exploratoria_2026.ipynb",
+      "bytes": 48341,
+      "sha256": "c2663ce4f0e395e7e1f0896f628e7180d22b9e4428e699eee9a9e2d972ef7522"
+    },
+    {
+      "arquivo": "notebooks/10_analise_exploratoria_2024_seis_videos.ipynb",
+      "bytes": 49328,
+      "sha256": "aa21bd01c05f61c5a2654edbd5b8cc5a35cfabc8fbd995ffc58ff47a59c93caf"
+    },
+    {
+      "arquivo": "notebooks/11_consolidacao_metodologica_amostragem.ipynb",
+      "bytes": 155954,
+      "sha256": "d9e6ab4b15a2e219ba4d5d2165109bc7fea8aae02ae3cd3c3cc2ce8c31999ec7"
+    },
+    {
+      "arquivo": "notebooks/12_auditoria_cobertura_videos.ipynb",
+      "bytes": 247029,
+      "sha256": "c7af067e94ffa554295fad0d35dfde7807aa08fd552cbe7a92443f81420e3c83"
+    },
+    {
+      "arquivo": "notebooks/13_amostras_segundo_anotador.ipynb",
+      "bytes": 426327,
+      "sha256": "5e3c3d6632f43bbcc5a7e02306ebadf9277dcc913d30d522a39d8b447768852c"
+    },
+    {
+      "arquivo": "notebooks/14_inventario_infraestrutura_computacional.ipynb",
+      "bytes": 240467,
+      "sha256": "00831753a77cf41a03814af3174330d656d5c7786bdb7df5bc2b6c37c3e6efb8"
+    },
+    {
+      "arquivo": "notebooks/15_integracao_preparacao_corpora.ipynb",
+      "bytes": 227754,
+      "sha256": "a77ae39ac2f409d06f33b07ab3704ed651e2cac6af1adbf82a48f0cb7d952682"
+    },
+    {
+      "arquivo": "notebooks/16_analise_lexical_comparativa.ipynb",
+      "bytes": 661323,
+      "sha256": "6ef2615952fe501896f12b11a23aa00b3dc0c638f9a82f56204557e05cf1e870"
+    },
+    {
+      "arquivo": "notebooks/17_exploracao_tematica.ipynb",
+      "bytes": 360868,
+      "sha256": "166397649f0716ed072922fd696c8856b387be09a15057250943fc8ae5ef5094"
+    },
+    {
+      "arquivo": "notebooks/18_integracao_anotacoes_concordancia_humana.ipynb",
+      "bytes": 1321981,
+      "sha256": "deedbda78ace6472abe2f8e396557c74964c0c0a59db337dffeba1c88f84b6e5"
+    },
+    {
+      "arquivo": "notebooks/19_modelagem_supervisionada.ipynb",
+      "bytes": 1208046,
+      "sha256": "472003771ffab4352b66e2ba66e849c48b2932d0b187e1de7ffa7e16dc3687d6"
+    },
+    {
+      "arquivo": "notebooks/19b_experimento_semantico_complementar.ipynb",
+      "bytes": 393364,
+      "sha256": "dbfac31fa6f3ace52e843f368a532359f86ca9034ef3fee03f74e017029535ef"
+    },
+    {
+      "arquivo": "notebooks/20_aplicacao_exploratoria_sintese_integrada.ipynb",
+      "bytes": 760671,
+      "sha256": "91ff2447fb5a5c5c99f2d1bf671fabb74fca9d2248a2cfedf26575c32ade91f4"
+    },
+    {
+      "arquivo": "notebooks/21_sintese_cientifica_integrada_completo.ipynb",
+      "bytes": 344729,
+      "sha256": "2456094af4c76ff85c9f2a019791da81b4fafaefb0fcd831a4c8e6f9b4a685df"
+    },
+    {
+      "arquivo": "notebooks/README.md",
+      "bytes": 3643,
+      "sha256": "f0f9141a6b4b72e161057313cc7df2a0146c7a33ede8689d22ce63d71968367c"
+    },
+    {
+      "arquivo": "resultados/notebook21/README.md",
+      "bytes": 2376,
+      "sha256": "bab89d9496cc146f707723cc2e6c97df33d1b724af5f49b6af3a25aec077d2ad"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A01_descobertas.csv",
+      "bytes": 11644,
+      "sha256": "d3c6ede1d535e22a691c04da5d3dc0d2ee0c30e63372f4305240f2065d193364"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A02_respostas.csv",
+      "bytes": 2922,
+      "sha256": "802cf1a3f5ece5fedc2a29accaeed0cd1f536408c633583dc4705479e6435f58"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A03_contribuicoes.csv",
+      "bytes": 687,
+      "sha256": "32c6862782dd0a1d2b97cfdc88291ce2999a3c8b924ccd090b900630ef42270e"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A04_limitacoes.csv",
+      "bytes": 1790,
+      "sha256": "702f3042e3a3e08f1c4ffac32903637ecd9354d5f2fe757808c0300d99e65777"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A05_rastreabilidade.csv",
+      "bytes": 5125,
+      "sha256": "09be60f7cf5a0916d93e7e93e1563d3718b8501ec41192ef8a90a3cefe8449ea"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A06_reconciliacao_OOF.csv",
+      "bytes": 425,
+      "sha256": "0282d6963c7c91a51687fc440bdef79e7d878cb8ec3afda1c093f043eb999705"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A07_suportes_humanos.csv",
+      "bytes": 2960,
+      "sha256": "8b846b9adcecb2c809be8bc1769984e520a1226284ccaa4651476b217d71b997"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A08_repeticoes.csv",
+      "bytes": 547,
+      "sha256": "3d4f8fb15227821dff4ef1ed70f8309e65f680fda13a571e547d59b05e824cd9"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A09_atributos_robustos.csv",
+      "bytes": 6454,
+      "sha256": "394a0ac83c80b2c58e0f9629d4f649580b9c4436869115d88984ae8308a99934"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A10_estabilidade_tematica.csv",
+      "bytes": 1005,
+      "sha256": "6f62b0ae20421efd680a9c97e6b1cb3bc60c97c3f0ce3eb6045f125dcf4b60a7"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A11_suportes_cenarios.csv",
+      "bytes": 723,
+      "sha256": "ebafa02febb35305d84f1557da0f65204fbb019bb5eb6a8394cfec532ff376a9"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A12_posicionamento_condicionado.csv",
+      "bytes": 2164,
+      "sha256": "048097089685bca2cb0aa73d9099048451da190d4fcf04f008d6177ffa4889df"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A13_multirrotulo.csv",
+      "bytes": 922,
+      "sha256": "c872e9242ccce694d0bbf4af0c6fa289408eb3ea2de446b8651dc53c7967b0ae"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A14_concordancia_multirrotulo.csv",
+      "bytes": 586,
+      "sha256": "47486885a721878497f44e7c496aafe5f922311ded3ba3a82bfc1c36f969fcf4"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A15_retencao_seletiva.csv",
+      "bytes": 408,
+      "sha256": "dfb50f0c4aac40c3c9ce52b0c91020cbff428f93462f2c644cabe61f244d924d"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A16_regularidades_seletivas.csv",
+      "bytes": 885,
+      "sha256": "762196202aad9a6ec8fb496dfee12e858f5c7d27729bbda8dd376ddf63353c1f"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A17_concordancia_modelos.csv",
+      "bytes": 190,
+      "sha256": "8a366f0cd451531a2bb2653e9a1917df1d3da1aca77d7bf6aea386d8dcb09a9b"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A18_sensibilidade_ponderacao.csv",
+      "bytes": 2394,
+      "sha256": "81e6b881ad47b22b9f385d191c4e011d2a935d31013b0be1e83d9080737dadf5"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A19_decisoes_nb20.csv",
+      "bytes": 3106,
+      "sha256": "809202ecc748ee4a7217f195a7a105873aefe4f4f887a1949c7bcb1e7a4823ed"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A20_limitacoes_nb20.csv",
+      "bytes": 4130,
+      "sha256": "8e6d9607c61d6dd7b9bc6035096d7487c2a2faf25f2743932fee978765cbe46b"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A21_distribuicao_tematica_compacta.csv",
+      "bytes": 9155,
+      "sha256": "d4cc3d4458cd7724c9d1cae8ba9d9ca2ee8101945a0c945d3b1f343151f16177"
+    },
+    {
+      "arquivo": "resultados/notebook21/complementos/A22_proximidade_lexical.csv",
+      "bytes": 351,
+      "sha256": "4e76aac5649f0a22ae31194ed66b3e832c8d844ccab72ec2bbd90363403f6e5f"
+    },
+    {
+      "arquivo": "resultados/notebook21/documentacao/dossie_cientifico.md",
+      "bytes": 13857,
+      "sha256": "7d89cd9c43b22a07ba4e5a2a893334e850161eac384d71d2e4982dd9d2811f01"
+    },
+    {
+      "arquivo": "resultados/notebook21/documentacao/inventario_figuras.csv",
+      "bytes": 753,
+      "sha256": "0928c02b7306fb2ce77b6c558dd782b89064c5378ac3875787bf473499636c7b"
+    },
+    {
+      "arquivo": "resultados/notebook21/documentacao/inventario_tabelas.csv",
+      "bytes": 2692,
+      "sha256": "8cf71724a428a3615445138ee726b437bc0c5a30c85e961a561f6143b7b65c65"
+    },
+    {
+      "arquivo": "resultados/notebook21/documentacao/objetivos_avaliados.csv",
+      "bytes": 1108,
+      "sha256": "69331666d7bd5f0fbaadd0ebc055cb18813e1264376f95338e1910a9aedf0cc0"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F01_composicao.png",
+      "bytes": 66040,
+      "sha256": "beb052f94b3d167f077893917eac5adb162b2ce998513034906186887df2f938"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F01_composicao.svg",
+      "bytes": 31175,
+      "sha256": "c53bc3b309258dc0a9093b92cc1dc0b0e3dafb52a2b7ddcd049ea53e2a9aa902"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F02_rarefacao.png",
+      "bytes": 161946,
+      "sha256": "fcbb28a435d7371fcf90745251427502d0ced11bfe2e3fd5d0a3b780bc3ddb5c"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F02_rarefacao.svg",
+      "bytes": 39996,
+      "sha256": "1dfb1b85c26c3dd8e900b8a99b41f27ad4663bba141e007d587a1df72705b6d7"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F03_temas.png",
+      "bytes": 94029,
+      "sha256": "619115f29e67c07a5fd32d3d5f908db6f978284f17a5aefb284878989de16c40"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F03_temas.svg",
+      "bytes": 46938,
+      "sha256": "68865c5c2f37cb063da7c59df3b9c834fb553458c1ab4875bb62d018eac9c85a"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F04_modelos.png",
+      "bytes": 82842,
+      "sha256": "1d1c9125561cf742d732ef7cdf1eca6789f134fd772593f11ec8486bd09a30f7"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F04_modelos.svg",
+      "bytes": 40017,
+      "sha256": "94b264bd69e7586ddf5ef247386e23c2d26b14958a1aa64aa38d0c607ddfd256"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F05_posicionamentos.png",
+      "bytes": 104483,
+      "sha256": "7532a7c5b497ccb739be2648a78bbb9db1324fb72f0f6d17bf29e941acf0f988"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F05_posicionamentos.svg",
+      "bytes": 44451,
+      "sha256": "6cede2cec4d8f223a3b212299da0fcfe68be407c10f5bece6e5e7cdac172c94e"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F06_regularidades.png",
+      "bytes": 86589,
+      "sha256": "d51108a4d361c9726b2fdf45914950582ef7ca67401d010d1df1aee84e2f6922"
+    },
+    {
+      "arquivo": "resultados/notebook21/figuras/F06_regularidades.svg",
+      "bytes": 39935,
+      "sha256": "aa8695c8d23853656c14a78cc55cf9dd93d0fae4d57e33497da20a344acfd4b2"
+    },
+    {
+      "arquivo": "resultados/notebook21/manifesto_final.json",
+      "bytes": 9811,
+      "sha256": "13aad8573a96910428e3e24540da817ecb942f5aaf1f26262687e914c3962a25"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T01_corpus.csv",
+      "bytes": 276,
+      "sha256": "be5133e79624c493583db32691faae956b0db1d7d52666cbe00a8ae0dd00d8d6"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T02_delimitacao_temporal.csv",
+      "bytes": 339,
+      "sha256": "fa0eeadeff9810421faee826f3d821bc724c5eca477502eb9a86607715992612"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T03_referencias_humanas.csv",
+      "bytes": 1189,
+      "sha256": "04406093601c6180c129bbd8e3584b807d39f409e4ca2921efff27de96375f49"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T04_diversidade_lexical.csv",
+      "bytes": 2241,
+      "sha256": "bd3e4debd5e9119fe90d2d48631959072dd46ccb76b1eec557c8bf29e8e5b105"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T05_distribuicao_tematica.csv",
+      "bytes": 20229,
+      "sha256": "183ba25ce17dff7bfb5257be1b0fd35cfcfe36d3a495278608a64e6c1a6dc7d4"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T06_modelos_lexicais.csv",
+      "bytes": 2617,
+      "sha256": "f4839d846e3b3a2b57b0f27a6b0c3bbb7a56c6de167e13bb8e8344b1ccb5d6f7"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T07_modelos_semanticos.csv",
+      "bytes": 1607,
+      "sha256": "025819ec057e8719db6143e42a6cf267c4c60c76c67705012420b3f3ecea6b70"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T08_posicionamentos.csv",
+      "bytes": 5799,
+      "sha256": "e91be19b3dba6d4677d583b87057df6e751fdc6ad5d62924caae5b22ff17ab39"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T09_regularidades.csv",
+      "bytes": 495,
+      "sha256": "036c659200cf683527dad24b8081b9819f1ef27b8b3d41b6bfed14ea07e900e6"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T10_alvos_enquadramentos.csv",
+      "bytes": 25224,
+      "sha256": "28b81be7ea63853c1dde36bbe34fc0c3ea200ed22f7826ab3f93bfb615068564"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T11_classificacao_seletiva.csv",
+      "bytes": 277,
+      "sha256": "dd86c8cba6ae0651613a9c534c019f81f8db7cde7f13233e6cb1adb8346e0303"
+    },
+    {
+      "arquivo": "resultados/notebook21/tabelas/T12_sinteses.csv",
+      "bytes": 3078,
+      "sha256": "105dcf9ee805d5aa7f253ef627b02d876480408d3aceec9bb432261af905df00"
+    }
+  ],
+  "sanitizacao_complementar": [
+    {
+      "arquivo": "notebooks/08_coleta_comentarios_2026.ipynb",
+      "intervencao": [
+        26
+      ]
+    },
+    {
+      "arquivo": "notebooks/14_inventario_infraestrutura_computacional.ipynb",
+      "intervencao": [
+        11
+      ]
+    },
+    {
+      "arquivo": "notebooks/18_integracao_anotacoes_concordancia_humana.ipynb",
+      "intervencao": [
+        39,
+        42,
+        45,
+        46,
+        48,
+        49,
+        52,
+        53,
+        54,
+        57,
+        58,
+        59,
+        60,
+        63,
+        66,
+        67,
+        68
+      ]
+    },
+    {
+      "arquivo": "notebooks/19_modelagem_supervisionada.ipynb",
+      "intervencao": [
+        61
+      ]
+    },
+    {
+      "arquivo": "documentacao/desenho_metodologico_experimental_PLN_20261129_v1_1.md",
+      "intervencao": "1 identificador"
+    }
+  ]
+}

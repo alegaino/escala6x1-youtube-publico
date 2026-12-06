@@ -1,0 +1,26 @@
+﻿id,dimensao,limitacao,restricao_interpretativa,origem
+C3-L01,Corpus,Seleção não probabilística de vídeos e comentários.,Não generalizar para a população brasileira.,Notebook 20 — C.3
+C3-L02,Temporalidade,Três janelas descontínuas de observação.,Não inferir trajetórias contínuas ou causalidade.,Notebook 20 — C.3
+C3-L03,Ponderação,S1 e S2 representam diferentes agregações.,Explicitar a estratégia em cada resultado.,Notebook 20 — C.3
+C3-L04,Repetições,Ocorrências textuais repetidas e concentradas.,Não inferir bots ou coordenação sem evidência.,Notebook 20 — C.3
+C3-L05,G2,Componentes de equivalência operacional.,Não presumir identidade semântica dos membros.,Notebook 20 — C.3
+C3-L06,Treinamento,Sobreposição entre treinamento e corpus.,Interpretar C2 a C4 como sensibilidades.,Notebook 20 — C.3
+C3-L07,T1-A,Desempenho preditivo imperfeito.,Não tratar frequências previstas como verdade.,Notebook 20 — C.3
+C3-L08,ME01,Seleção semântica complementar pós-hoc.,Não declarar validação confirmatória independente.,Notebook 20 — C.3
+C3-L09,Probabilidades,Probabilidades sem calibração.,Não interpretar escores como riscos calibrados.,Notebook 20 — C.3
+C3-L10,Classificação seletiva,Retenção diferencial das categorias previstas.,Não extrapolar a distribuição dos aceitos.,Notebook 20 — C.3
+C3-L11,Abstenção,Abstenção é uma decisão operacional.,Não confundir com posicionamento não identificável.,Notebook 20 — C.3
+C3-L12,T2-A,Elevada sensibilidade ao limiar de decisão.,Restringir conclusões sobre magnitudes.,Notebook 20 — C.3
+C3-L13,T4-A,Sensibilidade ao limiar e à ponderação.,Confrontar tendências com outras evidências.,Notebook 20 — C.3
+C3-L14,Multirrótulo,Conjuntos vazios e combinações potencialmente contraditórias.,Preservar predições brutas e explicitar limitações.,Notebook 20 — C.3
+C3-L15,T3-A,Exige categoria de alvo conhecida.,Restringir análise às referências humanas e avaliações existentes.,Notebook 20 — C.3
+C3-L16,T5-A,Aplicação restrita ao escopo experimental.,Não produzir frequências para o corpus integral.,Notebook 20 — C.3
+C3-L17,Robustez,Especificações compartilham dados e modelos.,Não interpretar concordância como replicação independente.,Notebook 20 — C.3
+C3-L18,Sensibilidade,Amplitudes decorrentes de especificações analíticas.,Não interpretar amplitudes como intervalos de confiança.,Notebook 20 — C.3
+C3-L19,Posicionamento,Categoria sem posicionamento identificável.,Não equiparar automaticamente à neutralidade política.,Notebook 20 — C.3
+C3-L20,Integração,"Evidências lexicais, temáticas e supervisionadas compartilham corpus.",Não tratar convergências como validações independentes.,Notebook 20 — C.3
+N20-L21,Reprodutibilidade documental,Notebook 19B original encontrado com zero bytes; artefatos experimentais persistidos permanecem íntegros.,"Recuperar o documento original quando possível, sem repetir indiscriminadamente os experimentos.",Encerramento N20
+N20-L22,Integração científica,"Confronto integrado com as evidências lexicais, temáticas e humanas ainda não realizado.",Não antecipar conclusões integradas antes da execução do Notebook 21.,Encerramento N20
+N20-L23,Representação semântica,A equivalência numérica entre novas gerações de embeddings e o procedimento anterior não foi diretamente testada mediante reprocessamento.,Registrar a preservação da revisão e dos parâmetros sem alegar equivalência numérica experimental além das verificações efetivamente realizadas.,Encerramento N20
+N20-L24,Referência seletiva,Indicadores OOF seletivos da C.3 foram transcritos dos resultados anteriormente consolidados.,Reconciliar diretamente com as tabelas originais do Notebook 19B na integração científica.,Encerramento N20
+N20-L25,Reexecução integral,A recuperação de resultados persistidos não demonstra a execução integral do notebook desde um kernel limpo.,Distinguir recuperação validada dos artefatos de uma auditoria completa de reexecução.,Encerramento N20

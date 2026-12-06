@@ -1,0 +1,5 @@
+﻿configuracao,modelo,comentarios,rotulos_totais,cardinalidade_media,cardinalidade_mediana,cardinalidade_maxima,conjuntos_vazios,conjuntos_unitarios,conjuntos_multiplos,nao_identificavel_com_outros,proporcao_vazios,proporcao_multiplos,proporcao_nao_identificavel_com_outros,natureza_aplicacao
+T2-A,M04,20305,21369,1.0524008864811623,1.0,6,5216,9964,5125,1405,0.2568825412459985,0.25240088648116227,0.06919477961093327,Exploratória com restrições
+T2-A,ML01,20305,47962,2.362078305836001,2.0,8,226,4378,15701,3081,0.01113026348190101,0.7732578182713618,0.1517360256094558,Exploratória com restrições
+T4-A,M04,20305,31774,1.5648362472297463,1.0,7,2741,9856,7708,401,0.13499138143314454,0.37961093326766804,0.01974883033735533,Exploratória com restrições
+T4-A,ML02,20305,45325,2.2322088155626694,2.0,7,649,7513,12143,1160,0.0319625707953706,0.5980300418616105,0.05712878601329722,Exploratória com restrições

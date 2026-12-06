@@ -1,0 +1,79 @@
+{
+    "projeto": "PLN - Escala 6x1",
+    "etapa": "B.4",
+    "data_registro_utc": "2026-11-29T16:47:06.824699+00:00",
+    "ambiente": {
+        "python": "3.14.10",
+        "implementacao": "CPython",
+        "sistema_operacional": "Windows",
+        "versao_sistema": "11",
+        "plataforma": "Windows-11-10.0.26200-SP0",
+        "arquitetura": "AMD64",
+        "ambiente_virtual": true
+    },
+    "dependencias_diretas": {
+        "ipykernel": "7.4.0",
+        "joblib": "1.6.0",
+        "matplotlib": "3.11.2",
+        "numpy": "2.5.4",
+        "openpyxl": "3.1.5",
+        "pandas": "3.1.0",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "seaborn": "0.13.2",
+        "threadpoolctl": "3.8.0"
+    },
+    "pacotes": {
+        "antes_instalacao": 72,
+        "apos_instalacao": 78,
+        "adicionados": 6,
+        "alterados": 0,
+        "removidos": 0
+    },
+    "auditorias": {
+        "compatibilidade": {
+            "aprovados": 4,
+            "total": 4
+        },
+        "instalacao": {
+            "aprovados": 7,
+            "total": 7
+        },
+        "funcionalidades": {
+            "aprovados": 19,
+            "total": 19,
+            "avisos": 0,
+            "dados": "exclusivamente_sinteticos",
+            "tempo_acumulado_segundos": 36.66
+        }
+    },
+    "semente_testes_funcionais": 42,
+    "arquivos": [
+        {
+            "caminho_relativo": "requirements.txt",
+            "sha256": "a9a11d0761e9094cc2794281ae29ac4e4ac26987989f28d20b8b5715253b0c47",
+            "tamanho_bytes": 342
+        },
+        {
+            "caminho_relativo": "requirements-lock.txt",
+            "sha256": "27c2c6705fb5b69580f7dfb35577182cfe51cf006649b491ddb8d308483cb2d8",
+            "tamanho_bytes": 1547
+        },
+        {
+            "caminho_relativo": "documentacao/infraestrutura/auditoria_testes_funcionais.csv",
+            "sha256": "4a7ec5e81a6cb49afc87d8c74a6d72ddf95a661a016c8c3026a3f33b5411f9d0",
+            "tamanho_bytes": 2044
+        },
+        {
+            "caminho_relativo": "documentacao/infraestrutura/registro_instalacao_dependencias.csv",
+            "sha256": "5819d955dc275b1ccd0c7f39b5eb04ced9a631a618f34a86689a13de379431d8",
+            "tamanho_bytes": 2738
+        }
+    ],
+    "limitacoes": [
+        "Testes funcionais realizados com dados sinteticos.",
+        "Desempenho cientifico dos modelos ainda nao avaliado.",
+        "Modelos semanticos e LLM possuem dependencias condicionais.",
+        "Inventario completo corresponde a plataforma de referencia."
+    ]
+}

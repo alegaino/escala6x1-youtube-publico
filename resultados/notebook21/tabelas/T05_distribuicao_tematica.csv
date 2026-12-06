@@ -1,0 +1,136 @@
+﻿metodo,cenario,janela,modelo_id,topico,peso_tematico_medio_pct,dominancia_pct,rotulo_provisorio,rotulo_revisado_e1
+NMF,S1,novembro_2024,NMF_k05_s42_S1,1,0.10220956279907749,0.0623719148177849,Expressões de concordância,Expressões de concordância
+NMF,S1,novembro_2024,NMF_k05_s42_S1,2,84.58678854153867,90.80459770114942,Componente lexical genérico,Componente lexical genérico
+NMF,S1,novembro_2024,NMF_k05_s42_S1,3,4.588304721803042,3.0384032789806645,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S1,novembro_2024,NMF_k05_s42_S1,4,0.20640911339694898,0.08019246190858059,Concordância enfática,Concordância enfática
+NMF,S1,novembro_2024,NMF_k05_s42_S1,5,10.51628806046265,6.014434643143544,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S1,maio_2026,NMF_k05_s42_S1,1,20.263866221665765,20.5900718076803,Expressões de concordância,Expressões de concordância
+NMF,S1,maio_2026,NMF_k05_s42_S1,2,64.9630773986366,69.12269747112082,Componente lexical genérico,Componente lexical genérico
+NMF,S1,maio_2026,NMF_k05_s42_S1,3,7.086660018152468,5.4324071183265685,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S1,maio_2026,NMF_k05_s42_S1,4,3.4980681207024293,2.2947236965344993,Concordância enfática,Concordância enfática
+NMF,S1,maio_2026,NMF_k05_s42_S1,5,4.1883282408427345,2.5600999063378085,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S1,outubro_2026,NMF_k05_s42_S1,1,0.02982239550966488,0.047080979284369114,Expressões de concordância,Expressões de concordância
+NMF,S1,outubro_2026,NMF_k05_s42_S1,2,93.15333403107861,96.09227871939736,Componente lexical genérico,Componente lexical genérico
+NMF,S1,outubro_2026,NMF_k05_s42_S1,3,1.145318615713707,0.6120527306967984,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S1,outubro_2026,NMF_k05_s42_S1,4,0.041503092242508345,0.0,Concordância enfática,Concordância enfática
+NMF,S1,outubro_2026,NMF_k05_s42_S1,5,5.6300218654554275,3.248587570621469,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S2,novembro_2024,NMF_k05_s42_S1,1,0.10219396355523387,0.06327397631745459,Expressões de concordância,Expressões de concordância
+NMF,S2,novembro_2024,NMF_k05_s42_S1,2,84.94453045017636,91.17779987345205,Componente lexical genérico,Componente lexical genérico
+NMF,S2,novembro_2024,NMF_k05_s42_S1,3,4.358050141916587,2.8292506553376118,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S2,novembro_2024,NMF_k05_s42_S1,4,0.20069886183887278,0.07231311579137666,Concordância enfática,Concordância enfática
+NMF,S2,novembro_2024,NMF_k05_s42_S1,5,10.394526582513341,5.8573623791015095,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S2,maio_2026,NMF_k05_s42_S1,1,5.7990183635692425,5.281553398058252,Expressões de concordância,Expressões de concordância
+NMF,S2,maio_2026,NMF_k05_s42_S1,2,79.17801734895569,84.46601941747572,Componente lexical genérico,Componente lexical genérico
+NMF,S2,maio_2026,NMF_k05_s42_S1,3,7.72514692140812,5.611650485436893,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S2,maio_2026,NMF_k05_s42_S1,4,2.189808989404179,1.5339805825242718,Concordância enfática,Concordância enfática
+NMF,S2,maio_2026,NMF_k05_s42_S1,5,5.108008376662628,3.1067961165048543,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S2,outubro_2026,NMF_k05_s42_S1,1,0.030011991197172492,0.047505938242280284,Expressões de concordância,Expressões de concordância
+NMF,S2,outubro_2026,NMF_k05_s42_S1,2,93.14904121900838,96.05700712589073,Componente lexical genérico,Componente lexical genérico
+NMF,S2,outubro_2026,NMF_k05_s42_S1,3,1.131270407663055,0.6175771971496438,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S2,outubro_2026,NMF_k05_s42_S1,4,0.040210400289726375,0.0,Concordância enfática,Concordância enfática
+NMF,S2,outubro_2026,NMF_k05_s42_S1,5,5.649465981841597,3.27790973871734,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S3,novembro_2024,NMF_k05_s42_S1,1,0.10248288576467603,0.015022748733796892,Expressões de concordância,Expressões de concordância
+NMF,S3,novembro_2024,NMF_k05_s42_S1,2,85.59453132750559,90.55225283950818,Componente lexical genérico,Componente lexical genérico
+NMF,S3,novembro_2024,NMF_k05_s42_S1,3,1.4662852801243758,0.8684834469637781,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S3,novembro_2024,NMF_k05_s42_S1,4,0.12782977666782858,0.05632799450000921,Concordância enfática,Concordância enfática
+NMF,S3,novembro_2024,NMF_k05_s42_S1,5,12.708870729937544,8.507912970294234,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S3,maio_2026,NMF_k05_s42_S1,1,3.7079880325661794,3.7507820053460725,Expressões de concordância,Expressões de concordância
+NMF,S3,maio_2026,NMF_k05_s42_S1,2,85.93872753749774,89.39151388720589,Componente lexical genérico,Componente lexical genérico
+NMF,S3,maio_2026,NMF_k05_s42_S1,3,1.4935891504493968,0.9895922197577204,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S3,maio_2026,NMF_k05_s42_S1,4,0.660778156201785,0.4180174031735199,Concordância enfática,Concordância enfática
+NMF,S3,maio_2026,NMF_k05_s42_S1,5,8.198917123284916,5.45009448451681,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+NMF,S3,outubro_2026,NMF_k05_s42_S1,1,0.03878043869069869,0.06313131313131314,Expressões de concordância,Expressões de concordância
+NMF,S3,outubro_2026,NMF_k05_s42_S1,2,93.62486763147182,96.6138382438543,Componente lexical genérico,Componente lexical genérico
+NMF,S3,outubro_2026,NMF_k05_s42_S1,3,1.1273950938242618,0.7144774462097166,Elogios e manifestações de apoio,Elogios e manifestações de apoio
+NMF,S3,outubro_2026,NMF_k05_s42_S1,4,0.05259198432005968,0.0,Concordância enfática,Concordância enfática
+NMF,S3,outubro_2026,NMF_k05_s42_S1,5,5.156364851693145,2.6085529968046837,Escalas e fim da jornada 6x1,Escalas e fim da jornada 6x1
+LDA,S1,novembro_2024,LDA_k10_s42_S1,1,8.360114245433783,7.119308562772877,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S1,novembro_2024,LDA_k10_s42_S1,2,12.787955821637546,13.044640470462443,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S1,novembro_2024,LDA_k10_s42_S1,3,7.942459972483587,6.932192818319523,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S1,novembro_2024,LDA_k10_s42_S1,4,11.053134256521414,10.78143098993139,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S1,novembro_2024,LDA_k10_s42_S1,5,5.339027355862465,4.036353916065223,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S1,novembro_2024,LDA_k10_s42_S1,6,14.880908157730632,17.214648489708633,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S1,novembro_2024,LDA_k10_s42_S1,7,10.135757199328594,10.790341263476789,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S1,novembro_2024,LDA_k10_s42_S1,8,8.657739031243231,9.043927648578812,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S1,novembro_2024,LDA_k10_s42_S1,9,8.819877074800319,7.867771540586296,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S1,novembro_2024,LDA_k10_s42_S1,10,12.023026884958327,13.169384300098013,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S1,maio_2026,LDA_k10_s42_S1,1,5.33912962413045,3.5903840149859505,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S1,maio_2026,LDA_k10_s42_S1,2,5.809883695789487,4.18357789572276,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S1,maio_2026,LDA_k10_s42_S1,3,7.85685349465998,7.102716203559163,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S1,maio_2026,LDA_k10_s42_S1,4,10.438585662604266,10.256009990633782,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S1,maio_2026,LDA_k10_s42_S1,5,9.544821855600595,8.03933812051202,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S1,maio_2026,LDA_k10_s42_S1,6,6.717293930743813,5.635341866999688,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S1,maio_2026,LDA_k10_s42_S1,7,7.269074706163385,6.259756478301592,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S1,maio_2026,LDA_k10_s42_S1,8,30.569986820775373,39.30689978145489,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S1,maio_2026,LDA_k10_s42_S1,9,6.4726765502684565,5.16703090852326,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S1,maio_2026,LDA_k10_s42_S1,10,9.981693659264398,10.458944739306899,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S1,outubro_2026,LDA_k10_s42_S1,1,5.462304490952497,4.378531073446328,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S1,outubro_2026,LDA_k10_s42_S1,2,7.392943661082131,5.979284369114877,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S1,outubro_2026,LDA_k10_s42_S1,3,13.480349455694931,13.983050847457626,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S1,outubro_2026,LDA_k10_s42_S1,4,12.134404685008446,13.135593220338984,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S1,outubro_2026,LDA_k10_s42_S1,5,14.199499114001604,14.26553672316384,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S1,outubro_2026,LDA_k10_s42_S1,6,12.06067788388976,13.135593220338984,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S1,outubro_2026,LDA_k10_s42_S1,7,12.802691785658343,14.030131826741995,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S1,outubro_2026,LDA_k10_s42_S1,8,3.747001259917499,2.7777777777777777,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S1,outubro_2026,LDA_k10_s42_S1,9,7.279441853563269,6.261770244821093,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S1,outubro_2026,LDA_k10_s42_S1,10,11.440685810231582,12.052730696798493,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S2,novembro_2024,LDA_k10_s42_S1,1,8.3455178493561,7.095724487028835,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S2,novembro_2024,LDA_k10_s42_S1,2,12.789529529808332,13.025399981921721,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S2,novembro_2024,LDA_k10_s42_S1,3,7.983824892306372,6.978215673867847,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S2,novembro_2024,LDA_k10_s42_S1,4,11.107419039671571,10.856006508180421,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S2,novembro_2024,LDA_k10_s42_S1,5,5.1784632720563755,3.832595136942963,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S2,novembro_2024,LDA_k10_s42_S1,6,15.01683996927072,17.427460905721777,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S2,novembro_2024,LDA_k10_s42_S1,7,10.23755429519204,10.946397902919642,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S2,novembro_2024,LDA_k10_s42_S1,8,8.449574834798499,8.740847871282655,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S2,novembro_2024,LDA_k10_s42_S1,9,8.763861323006413,7.791738226520835,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S2,novembro_2024,LDA_k10_s42_S1,10,12.127414994533485,13.305613305613306,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S2,maio_2026,LDA_k10_s42_S1,1,5.801206724437099,4.427184466019417,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S2,maio_2026,LDA_k10_s42_S1,2,6.343185768423202,5.048543689320388,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S2,maio_2026,LDA_k10_s42_S1,3,8.93760996191729,8.815533980582524,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S2,maio_2026,LDA_k10_s42_S1,4,12.1159417925723,12.679611650485437,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S2,maio_2026,LDA_k10_s42_S1,5,10.909356205113003,9.786407766990292,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S2,maio_2026,LDA_k10_s42_S1,6,7.53539947071966,7.009708737864077,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S2,maio_2026,LDA_k10_s42_S1,7,8.151373041018383,7.708737864077669,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S2,maio_2026,LDA_k10_s42_S1,8,21.75971499202785,25.533980582524272,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S2,maio_2026,LDA_k10_s42_S1,9,6.9794368733091385,6.116504854368932,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S2,maio_2026,LDA_k10_s42_S1,10,11.466775170462054,12.87378640776699,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S2,outubro_2026,LDA_k10_s42_S1,1,5.495321420802124,4.418052256532066,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S2,outubro_2026,LDA_k10_s42_S1,2,7.415325899604975,6.033254156769596,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S2,outubro_2026,LDA_k10_s42_S1,3,13.563876216850268,14.109263657957245,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S2,outubro_2026,LDA_k10_s42_S1,4,12.093529431474915,13.016627078384799,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S2,outubro_2026,LDA_k10_s42_S1,5,13.99702520912072,13.966745843230404,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S2,outubro_2026,LDA_k10_s42_S1,6,12.108974923905425,13.159144893111637,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S2,outubro_2026,LDA_k10_s42_S1,7,12.889335427782648,14.156769596199526,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S2,outubro_2026,LDA_k10_s42_S1,8,3.689832341138002,2.7078384798099764,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S2,outubro_2026,LDA_k10_s42_S1,9,7.304027226013576,6.318289786223278,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S2,outubro_2026,LDA_k10_s42_S1,10,11.442751903307405,12.114014251781473,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S3,novembro_2024,LDA_k10_s42_S1,1,8.561258099215312,6.987646401431781,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S3,novembro_2024,LDA_k10_s42_S1,2,14.205694880294912,14.958986483265107,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S3,novembro_2024,LDA_k10_s42_S1,3,8.303548143619416,6.902564826702849,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S3,novembro_2024,LDA_k10_s42_S1,4,9.653866490102718,9.103880058726459,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S3,novembro_2024,LDA_k10_s42_S1,5,3.755323366321845,2.3734880195014036,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S3,novembro_2024,LDA_k10_s42_S1,6,17.03043760472186,19.782634396027362,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S3,novembro_2024,LDA_k10_s42_S1,7,13.443914149838566,15.856131820836158,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S3,novembro_2024,LDA_k10_s42_S1,8,4.2945706583664265,3.654415093610899,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S3,novembro_2024,LDA_k10_s42_S1,9,10.575135750065586,10.032940351763603,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S3,novembro_2024,LDA_k10_s42_S1,10,10.176250857453333,10.347312548134378,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S3,maio_2026,LDA_k10_s42_S1,1,6.433628124592945,5.543971347042765,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S3,maio_2026,LDA_k10_s42_S1,2,8.393491316190556,6.386852371907055,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S3,maio_2026,LDA_k10_s42_S1,3,10.51277547718753,10.545531436176638,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S3,maio_2026,LDA_k10_s42_S1,4,11.674188446587717,13.294144522518392,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S3,maio_2026,LDA_k10_s42_S1,5,5.742727594376671,3.9703477086548875,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S3,maio_2026,LDA_k10_s42_S1,6,14.266985321110957,15.803320856710066,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S3,maio_2026,LDA_k10_s42_S1,7,14.214690694582059,14.624524443321043,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S3,maio_2026,LDA_k10_s42_S1,8,7.6435864995021445,8.571956899091044,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S3,maio_2026,LDA_k10_s42_S1,9,9.772540471886252,9.512675441219534,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S3,maio_2026,LDA_k10_s42_S1,10,11.34538605398322,11.74667497335858,Representatividade e demandas populares,Representatividade política e demandas populares
+LDA,S3,outubro_2026,LDA_k10_s42_S1,1,5.422338019179385,3.964287105019843,Remuneração e relações trabalhistas,"Remuneração, jornada e relações trabalhistas"
+LDA,S3,outubro_2026,LDA_k10_s42_S1,2,7.522082315053442,6.430484150232117,Escalas e condições empresariais,Escalas e organização das relações de trabalho
+LDA,S3,outubro_2026,LDA_k10_s42_S1,3,14.758245168957554,14.913815339234498,Custos e consequências trabalhistas,Argumentação trabalhista e avaliação de medidas
+LDA,S3,outubro_2026,LDA_k10_s42_S1,4,12.398019123141326,13.568021073928902,Disputas político-ideológicas,Disputas político-ideológicas
+LDA,S3,outubro_2026,LDA_k10_s42_S1,5,12.547973192788465,12.352494012440856,Avaliação de atores políticos,Avaliação de atores políticos e eleitorais
+LDA,S3,outubro_2026,LDA_k10_s42_S1,6,11.572625788059202,12.793491217678543,"Jornada, descanso e condições de vida",Jornada e condições de trabalho e descanso
+LDA,S3,outubro_2026,LDA_k10_s42_S1,7,13.386358372787974,14.951574023325934,Consequências econômicas e empresariais,Consequências econômicas e empresariais
+LDA,S3,outubro_2026,LDA_k10_s42_S1,8,3.5572332207945383,2.5982891118102374,Concordância e apoio personalizado,Concordância e manifestações de apoio
+LDA,S3,outubro_2026,LDA_k10_s42_S1,9,6.235136538740577,4.9362829822911705,Fim da escala e atuação parlamentar,Fim da escala e debate político-legislativo
+LDA,S3,outubro_2026,LDA_k10_s42_S1,10,12.599988260497542,13.491260984037904,Representatividade e demandas populares,Representatividade política e demandas populares

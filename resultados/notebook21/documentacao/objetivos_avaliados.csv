@@ -1,0 +1,8 @@
+﻿objetivo,avaliacao,evidencias,restricao,formulacao
+OE1,Cumprido,"NB15, NB16 e Google Trends",Corpus intencional; documentação histórica parcial.,"Construir, validar e caracterizar o corpus."
+OE2,Cumprido,NB16,Comparações descritivas.,Comparar padrões lexicais entre janelas.
+OE3,Cumprido,NB17,"Solução exploratória, dependente da estabilidade.",Explorar tópicos latentes e sua distribuição temporal.
+OE4,Cumprido,NB18,Concordância em 72 comentários compartilhados.,Desenvolver e avaliar o protocolo de anotação e a concordância humana.
+OE5,Cumprido,NB19 e NB19B,Desempenho heterogêneo por tarefa e categoria.,"Comparar técnicas computacionais para identificar posicionamentos, enquadramentos, alvos e sentimentos associados."
+OE6,Cumprido no escopo investigado,NB19 e NB19B,Diagnóstico temporal OOF; sem teste prospectivo.,"Investigar erros, limitações e desempenho temporal quando viável."
+OE7,Cumprido com restrições fundamentadas,NB20,T3 com alvo conhecido; T5 exclusivamente experimental.,Explorar condicionalmente a aplicação de classificadores ao corpus integral.

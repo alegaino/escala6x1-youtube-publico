@@ -1,0 +1,55 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Ambientes computacionais
+.venv/
+.venv_semantico/
+.venv*/
+venv/
+
+# Arquivos temporarios
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Dados e modelos nao destinados a publicacao
+dados/brutos/
+dados/intermediarios/
+dados/processados/**
+
+# Preservar somente os modulos cientificos selecionados
+!dados/processados/**/
+!dados/processados/**/carregar_corpus_preparado.py
+!dados/processados/**/representacao_textual_e4.py
+!dados/processados/**/carregar_base_supervisionada.py
+!dados/processados/**/gerar_embeddings.py
+!dados/processados/**/gerar_embeddings_corpus.py
+
+# Checkpoints e modelos binarios
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+
+# Arquivos pessoais e materiais de terceiros
+referencias/
+exportacoes_chat/
+*.xlsm
+*.xlsx
+*.zip
+*.7z
+*.log

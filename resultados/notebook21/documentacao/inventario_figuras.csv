@@ -1,0 +1,7 @@
+﻿figura,fonte,nota
+F01_composicao,NB20/C1/composicao_janelas,Seis vídeos em cada janela; seleção intencional.
+F02_rarefacao,NB16/tabelas/E1/df_rarefacao_d3.csv,Diversidade lexical não equivale à diversidade de opiniões.
+F03_temas,NB17/tabelas/df_distribuicoes_finais_e4.csv,Pesos temáticos; solução exploratória com baixa estabilidade entre sementes.
+F04_modelos,NB19B/encerramento_notebook19b/tabelas/comparacao_principal.csv,Experimento B: subconjunto reconciliado; não é teste prospectivo.
+F05_posicionamentos,NB20/C1/distribuicoes_janelas,A-S1: peso por comentário; A-S2: peso por vídeo. Não são opiniões comprovadas.
+F06_regularidades,NB20/C2/regularidades,Amplitudes de sensibilidade; não são intervalos de confiança.

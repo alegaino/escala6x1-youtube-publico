@@ -1,0 +1,3 @@
+﻿configuracao,modelo_referencia,modelo_alternativo,limiar_alternativo,comentarios,conjuntos_identicos,conjuntos_divergentes,exact_match,concordancia_binaria,jaccard_medio,jaccard_sem_duplos_vazios,ambos_vazios,rotulos_adicionados,rotulos_removidos,empates_m04_050,empates_limiar_alternativo,divergencias_regra_nativa_m04
+T2-A,M04,ML01,0.4,20305,5628,14677,0.277173110071411,0.8809384164222873,0.49880940655011086,0.49316823546989397,226,26593,0,0,0,0
+T4-A,M04,ML02,0.45,20305,10606,9699,0.5223344003939916,0.9165784289583846,0.7332519553007117,0.7244444928968738,649,13551,0,0,0,0

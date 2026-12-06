@@ -1,0 +1,27 @@
+﻿id,dimensao,decisao,justificativa
+N20-D01,Escopo,"Encerrar o Notebook 20 após as etapas A, B e C.",Transferir a integração científica para o Notebook 21.
+N20-D02,Entrada textual,Utilizar texto_conservador.,Preservar a representação textual supervisionada.
+N20-D03,T1-A,Utilizar ME01 como aplicação exploratória principal.,Preservar a autorização condicionada do Notebook 19B.
+N20-D04,T1-A,Manter M04 como referência obrigatória.,Examinar a sensibilidade à representação semântica.
+N20-D05,T1-A,Preservar MS02 como componente diagnóstico.,Caracterizar a contribuição do componente híbrido.
+N20-D06,Ensemble,Combinar M04 e MS02 com pesos iguais.,Preservar a especificação original de ME01.
+N20-D07,Classificação integral,Preservar a decisão por argmax.,Evitar correções arbitrárias das categorias previstas.
+N20-D08,T2-A,"Comparar M04 e ML01 com limiar 0,40.",Caracterizar a sensibilidade dos alvos ao limiar.
+N20-D09,T4-A,"Comparar M04 e ML02 com limiar 0,45.",Caracterizar a sensibilidade dos enquadramentos.
+N20-D10,T3-A,Restringir a aplicação a alvos conhecidos.,Não propagar erros de T2-A em uma cascata automática.
+N20-D11,T5-A,Preservar o escopo exclusivamente experimental.,Não produzir frequências indiscriminadas.
+N20-D12,Multirrótulo,Não aplicar pós-processamento semântico.,Preservar as decisões brutas e suas limitações.
+N20-D13,Ponderação,Manter S1 e S2.,Examinar a influência do volume desigual dos vídeos.
+N20-D14,Composição,Preservar o cenário integral C0.,Manter uma referência comum de comparação.
+N20-D15,Repetições,Controlar textos exatos repetidos intravídeo em C1.,Separar volume textual de repetição de ocorrências.
+N20-D16,Treinamento,Excluir os comentários de treino em C2.,Investigar a sensibilidade à sobreposição direta.
+N20-D17,Equivalência exata,Excluir equivalentes textuais em C3.,Investigar a sensibilidade à sobreposição textual.
+N20-D18,Equivalência ampliada,Excluir componentes relacionados ao treino em C4.,Preservar os critérios operacionais de G2.
+N20-D19,Sensibilidade textual,Concentrar os cinco cenários em T1-A.,Preservar o escopo da aplicação principal.
+N20-D20,Classificação seletiva,"Utilizar exclusivamente o limiar descritivo de 0,50.",Evitar nova otimização de limiares.
+N20-D21,Abstenção,Não tratar abstenção como categoria de posicionamento.,Distinguir decisão operacional de categoria discursiva.
+N20-D22,Frequências,Não extrapolar as distribuições dos casos aceitos.,Preservar a restrição decorrente da seleção diferencial.
+N20-D23,Probabilidades,Não interpretar os escores como probabilidades calibradas.,Preservar os limites da avaliação experimental.
+N20-D24,Inferência,Manter natureza descritiva e exploratória.,Não produzir generalizações populacionais ou causais.
+N20-D25,Integração,Não tratar métodos sobre o mesmo corpus como independentes.,Evitar superestimar a força das convergências.
+N20-D26,Continuidade,Não realizar novos treinamentos no Notebook 21.,Priorizar interpretação e comunicação científica.
